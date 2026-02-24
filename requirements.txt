@@ -1,0 +1,6 @@
+pygame
+pytest
+pymongo
+flask
+flask-cors
+python-dotenv
